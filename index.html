@@ -1,0 +1,245 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="POA PRA TI. Descubra eventos, cultura, música e esporte em Porto Alegre.">
+  <title>POA PRA TI | A cidade é tua</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <div class="noise"></div>
+
+  <header class="header">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">P</span>
+      <span>POA <strong>PRA TI.</strong></span>
+    </a>
+
+    <nav class="nav">
+      <a href="#inicio">Início</a>
+      <a href="#eventos">Eventos</a>
+      <a href="#sobre">Sobre</a>
+    </nav>
+
+    <a href="#eventos" class="header-button">EXPLORAR ↗</a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-content">
+        <p class="eyebrow">PORTO ALEGRE • RIO GRANDE DO SUL</p>
+
+        <h1>
+          A CIDADE<br>
+          É <span>TUA.</span>
+        </h1>
+
+        <p class="hero-description">
+          A cidade pulsa. A cultura acontece.
+          E você não vai ficar de fora.
+        </p>
+
+        <a href="#eventos" class="button-primary">
+          DESCOBRIR EVENTOS <span>↗</span>
+        </a>
+      </div>
+
+      <div class="hero-side">
+        <span class="hero-number">01</span>
+        <span class="hero-vertical">VIVA PORTO ALEGRE</span>
+      </div>
+
+      <div class="hero-bottom">
+        <span>25°25' S — 49°16' W</span>
+        <span>DESCUBRA O QUE MOVE A CIDADE ↓</span>
+      </div>
+    </section>
+
+    <section class="ticker">
+      <div class="ticker-track">
+        <span>MÚSICA ✳ CULTURA ✳ ESPORTE ✳ ARTE ✳ EXPERIÊNCIAS ✳</span>
+        <span>MÚSICA ✳ CULTURA ✳ ESPORTE ✳ ARTE ✳ EXPERIÊNCIAS ✳</span>
+      </div>
+    </section>
+
+    <section class="events-section" id="eventos">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">AGENDA DA CIDADE / 2026</p>
+          <h2>O QUE TÁ<br><span>ROLANDO?</span></h2>
+        </div>
+
+        <p class="section-description">
+          Os rolês que movimentam Porto Alegre.
+          Escolhe o teu próximo destino.
+        </p>
+      </div>
+
+      <div class="event-tools">
+        <input
+          type="search"
+          id="searchInput"
+          placeholder="Buscar evento..."
+          aria-label="Buscar evento"
+        >
+
+        <select id="categoryFilter" aria-label="Filtrar por categoria">
+          <option value="todos">TODAS AS CATEGORIAS</option>
+          <option value="musica">MÚSICA</option>
+          <option value="cultura">CULTURA</option>
+          <option value="esporte">ESPORTE</option>
+        </select>
+      </div>
+
+      <div class="event-grid" id="eventGrid">
+
+        <!-- EVENTO 01 -->
+        <article class="event-card" data-category="musica">
+          <a href="evento-1.html" class="event-image">
+            <img
+              src="https://images.unsplash.com/photo-1459749411175-04bf5292ceea?auto=format&fit=crop&w=1000&q=85"
+              alt="Festival de música"
+            >
+            <span class="event-number">01</span>
+            <span class="event-category">MÚSICA</span>
+          </a>
+
+          <div class="event-card-content">
+            <p class="event-date">12 DEZ 2026</p>
+            <h3>RAP IN CENA</h3>
+            <p>Um dos maiores encontros da cultura hip-hop do Brasil.</p>
+            <a href="evento-1.html" class="event-link">VER EVENTO ↗</a>
+          </div>
+        </article>
+
+        <!-- EVENTO 02 -->
+        <article class="event-card" data-category="cultura">
+          <a href="evento-2.html" class="event-image">
+            <img
+              src="https://images.unsplash.com/photo-1512389142860-9c449e58a543?auto=format&fit=crop&w=1000&q=85"
+              alt="Decoração natalina"
+            >
+            <span class="event-number">02</span>
+            <span class="event-category">CULTURA</span>
+          </a>
+
+          <div class="event-card-content">
+            <p class="event-date">03—23 DEZ 2026</p>
+            <h3>PORTO ALEGRE ENCANTADA</h3>
+            <p>A magia do Natal toma conta de Porto Alegre.</p>
+            <a href="evento-2.html" class="event-link">VER EVENTO ↗</a>
+          </div>
+        </article>
+
+        <!-- EVENTO 03 -->
+        <article class="event-card" data-category="musica">
+          <a href="evento-3.html" class="event-image">
+            <img
+              src="https://images.unsplash.com/photo-1514525253161-7a46d19cd819?auto=format&fit=crop&w=1000&q=85"
+              alt="Apresentação musical"
+            >
+            <span class="event-number">03</span>
+            <span class="event-category">MÚSICA</span>
+          </a>
+
+          <div class="event-card-content">
+            <p class="event-date">03, 10 E 17 DEZ</p>
+            <h3>VITRINE CULTURAL</h3>
+            <p>Artistas e música ocupando as ruas do Centro Histórico.</p>
+            <a href="evento-3.html" class="event-link">VER EVENTO ↗</a>
+          </div>
+        </article>
+
+        <!-- EVENTO 04 -->
+        <article class="event-card" data-category="cultura">
+          <a href="evento-4.html" class="event-image">
+            <img
+              src="https://images.unsplash.com/photo-1561214115-f2f134cc4912?auto=format&fit=crop&w=1000&q=85"
+              alt="Exposição artística"
+            >
+            <span class="event-number">04</span>
+            <span class="event-category">CULTURA</span>
+          </a>
+
+          <div class="event-card-content">
+            <p class="event-date">A PARTIR DE 01 DEZ</p>
+            <h3>CASTELO RÁ-TIM-BUM</h3>
+            <p>Uma experiência inspirada em um clássico da televisão.</p>
+            <a href="evento-4.html" class="event-link">VER EVENTO ↗</a>
+          </div>
+        </article>
+
+        <!-- EVENTO 05 -->
+        <article class="event-card" data-category="cultura">
+          <a href="evento-5.html" class="event-image">
+            <img
+              src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=1000&q=85"
+              alt="Sala de cinema"
+            >
+            <span class="event-number">05</span>
+            <span class="event-category">CINEMA</span>
+          </a>
+
+          <div class="event-card-content">
+            <p class="event-date">A PARTIR DE 08 DEZ</p>
+            <h3>CINEMA NEGRO EM AÇÃO</h3>
+            <p>Uma programação dedicada ao cinema e à produção audiovisual negra.</p>
+            <a href="evento-5.html" class="event-link">VER EVENTO ↗</a>
+          </div>
+        </article>
+
+        <!-- EVENTO 06 -->
+        <article class="event-card" data-category="esporte">
+          <a href="evento-6.html" class="event-image">
+            <img
+              src="https://images.unsplash.com/photo-1522778119026-d647f0596c20?auto=format&fit=crop&w=1000&q=85"
+              alt="Estádio de futebol"
+            >
+            <span class="event-number">06</span>
+            <span class="event-category">ESPORTE</span>
+          </a>
+
+          <div class="event-card-content">
+            <p class="event-date">02 DEZ 2026</p>
+            <h3>GRÊMIO X MIRASSOL</h3>
+            <p>Uma noite de futebol na Arena do Grêmio.</p>
+            <a href="evento-6.html" class="event-link">VER EVENTO ↗</a>
+          </div>
+        </article>
+
+      </div>
+
+      <p id="emptyState" hidden>Nenhum evento encontrado.</p>
+    </section>
+
+    <section class="about-section" id="sobre">
+      <p class="eyebrow">MAIS QUE UMA AGENDA</p>
+      <h2>PORTO ALEGRE<br>É <span>MOVIMENTO.</span></h2>
+      <p>
+        O POA PRA TI conecta você com experiências,
+        eventos e tudo aquilo que faz a cidade acontecer.
+      </p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="index.html" class="brand">
+      <span class="brand-mark">P</span>
+      <span>POA <strong>PRA TI.</strong></span>
+    </a>
+
+    <p>FEITO PARA QUEM VIVE A CIDADE.</p>
+    <span>© 2026 POA PRA TI</span>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
