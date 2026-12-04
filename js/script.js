@@ -86,7 +86,6 @@ document.addEventListener("DOMContentLoaded", () => {
     footerYear.textContent = new Date().getFullYear();
   }
 
-
   const internalLinks = document.querySelectorAll(
     'a[href^="#"]'
   );
@@ -111,3 +110,4 @@ document.addEventListener("DOMContentLoaded", () => {
   });
 
 });
+
