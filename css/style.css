@@ -1,5 +1,7 @@
 
-@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=DM+Sans:wght@400;500;700;800&display=swap');
+/* ========================================
+   POA PRA TI | CSS PRINCIPAL
+======================================== */
 
 :root {
   --asphalt: #151719;
@@ -50,16 +52,29 @@ img {
   color: var(--asphalt);
 }
 
-/* TEXTURA */
+:focus-visible {
+  outline: 2px solid var(--orange);
+  outline-offset: 4px;
+}
+
+
+/* ========================================
+   TEXTURA
+======================================== */
 
 .noise {
   position: fixed;
   inset: 0;
-  pointer-events: none;
   z-index: 1000;
+  pointer-events: none;
   opacity: .055;
   background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.6'/%3E%3C/svg%3E");
 }
+
+
+/* ========================================
+   CABEÇALHO
+======================================== */
 
 .header {
   width: 100%;
@@ -78,12 +93,13 @@ img {
   display: flex;
   align-items: center;
   gap: 12px;
-  font-weight: 800;
   font-size: 17px;
+  font-weight: 800;
   letter-spacing: 1px;
 }
 
-.brand strong {
+.brand strong,
+.brand-dot {
   color: var(--lime);
 }
 
@@ -120,6 +136,7 @@ img {
 }
 
 .header-button {
+  display: inline-block;
   padding: 13px 19px;
   background: var(--lime);
   color: var(--asphalt);
@@ -135,17 +152,18 @@ img {
   transform: translateY(-3px);
 }
 
-/* =========================================
+
+/* ========================================
    HERO PRINCIPAL
-========================================= */
+======================================== */
 
 .hero {
   min-height: 690px;
+  padding: 115px 10% 70px;
   background:
-    linear-gradient(90deg, rgba(21,23,25,.98) 0%, rgba(21,23,25,.82) 50%, rgba(21,23,25,.25) 100%),
+    linear-gradient(90deg, rgba(21,23,25,.98), rgba(21,23,25,.82) 50%, rgba(21,23,25,.25)),
     url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=2000&q=90") center/cover;
   color: white;
-  padding: 115px 10% 70px;
   position: relative;
   display: flex;
   align-items: center;
@@ -155,6 +173,7 @@ img {
   max-width: 760px;
   position: relative;
   z-index: 2;
+  animation: fadeUp .8s ease both;
 }
 
 .eyebrow {
@@ -194,12 +213,12 @@ img {
   padding: 17px 24px;
   background: var(--lime);
   color: var(--asphalt);
+  border: none;
   font-size: 11px;
   font-weight: 900;
   letter-spacing: 1px;
-  border: none;
-  transition: .3s;
   cursor: pointer;
+  transition: .3s;
 }
 
 .button-primary:hover {
@@ -214,8 +233,8 @@ img {
 
 .hero-side {
   position: absolute;
-  right: 9%;
   top: 20%;
+  right: 9%;
   height: 60%;
   display: flex;
   flex-direction: column;
@@ -224,17 +243,17 @@ img {
 }
 
 .hero-number {
+  color: var(--lime);
   font-family: 'Barlow Condensed', sans-serif;
   font-size: 70px;
   font-weight: 900;
-  color: var(--lime);
 }
 
 .hero-vertical {
   writing-mode: vertical-rl;
+  color: white;
   font-size: 10px;
   letter-spacing: 4px;
-  color: white;
 }
 
 .hero-bottom {
@@ -249,6 +268,11 @@ img {
   font-weight: 700;
   letter-spacing: 2px;
 }
+
+
+/* ========================================
+   TICKER
+======================================== */
 
 .ticker {
   height: 65px;
@@ -266,22 +290,24 @@ img {
 }
 
 .ticker-track span {
+  padding-right: 35px;
   white-space: nowrap;
   font-family: 'Barlow Condensed', sans-serif;
   font-size: 27px;
   font-weight: 900;
   letter-spacing: 2px;
-  padding-right: 35px;
 }
 
 @keyframes tickerMove {
-  from {
-    transform: translateX(0);
-  }
   to {
     transform: translateX(-50%);
   }
 }
+
+
+/* ========================================
+   SEÇÃO DE EVENTOS
+======================================== */
 
 .events-section {
   padding: 120px 9%;
@@ -291,8 +317,8 @@ img {
   display: flex;
   justify-content: space-between;
   align-items: flex-end;
-  margin-bottom: 55px;
   gap: 35px;
+  margin-bottom: 55px;
 }
 
 .section-heading h2,
@@ -304,18 +330,20 @@ img {
   letter-spacing: -2px;
 }
 
-.section-heading h2 span,
-.about-section h2 span {
+.section-heading h2 span {
   color: var(--orange);
 }
 
 .section-description {
   max-width: 280px;
+  padding-bottom: 5px;
   color: #62676A;
   font-size: 14px;
   line-height: 1.8;
-  padding-bottom: 5px;
 }
+
+
+/* PESQUISA */
 
 .event-tools {
   display: flex;
@@ -326,14 +354,14 @@ img {
 .event-tools input,
 .event-tools select {
   min-height: 52px;
+  padding: 0 17px;
   border: 1px solid #D5D5D0;
   background: transparent;
-  padding: 0 17px;
-  outline: none;
   color: var(--asphalt);
   font-size: 11px;
   font-weight: 800;
   letter-spacing: .5px;
+  outline: none;
 }
 
 .event-tools input {
@@ -354,6 +382,9 @@ img {
   color: #777;
 }
 
+
+/* CARDS */
+
 .event-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -361,8 +392,8 @@ img {
 }
 
 .event-card {
-  background: white;
   min-width: 0;
+  background: white;
   transition: transform .35s, box-shadow .35s;
 }
 
@@ -376,15 +407,14 @@ img {
 }
 
 .event-image {
-  display: block;
   height: 250px;
+  display: block;
   position: relative;
   overflow: hidden;
   background: var(--concrete);
 }
 
 .event-image img {
-  width: 100%;
   height: 100%;
   transition: transform .6s;
 }
@@ -397,9 +427,9 @@ img {
   position: absolute;
   top: 15px;
   left: 15px;
+  padding: 8px 12px;
   background: var(--lime);
   color: var(--asphalt);
-  padding: 8px 12px;
   font-family: 'Barlow Condensed', sans-serif;
   font-size: 22px;
   font-weight: 900;
@@ -422,19 +452,19 @@ img {
 }
 
 .event-date {
+  margin-bottom: 12px;
   color: var(--orange);
   font-size: 10px;
   font-weight: 900;
   letter-spacing: 1px;
-  margin-bottom: 12px;
 }
 
 .event-card-content h3 {
+  margin-bottom: 13px;
   font-family: 'Barlow Condensed', sans-serif;
   font-size: 32px;
-  line-height: .95;
   font-weight: 900;
-  margin-bottom: 13px;
+  line-height: .95;
 }
 
 .event-card-content > p:not(.event-date) {
@@ -462,26 +492,28 @@ img {
 
 #emptyState {
   padding: 35px 0;
-  font-weight: 700;
   color: var(--orange);
+  font-weight: 700;
 }
+
+
+/* ========================================
+   SOBRE
+======================================== */
 
 .about-section {
+  padding: 110px 10%;
   background: var(--asphalt);
   color: white;
-  padding: 110px 10%;
 }
 
-.about-section .eyebrow {
+.about-section .eyebrow,
+.about-section h2 span {
   color: var(--lime);
 }
 
 .about-section h2 {
   margin-bottom: 30px;
-}
-
-.about-section h2 span {
-  color: var(--lime);
 }
 
 .about-section > p:last-child {
@@ -491,47 +523,53 @@ img {
   line-height: 1.8;
 }
 
+
+/* ========================================
+   TODAS AS PÁGINAS DE EVENTOS
+   Layout padronizado para os 12 eventos
+======================================== */
+
 .event-detail {
-  padding: 65px 10% 110px;
   min-height: 75vh;
+  padding: 0 0 90px;
 }
 
-.back-link {
-  display: inline-block;
-  margin-bottom: 65px;
-  padding-bottom: 8px;
-  border-bottom: 2px solid var(--lime);
-  font-size: 10px;
-  font-weight: 900;
-  letter-spacing: 1px;
-  transition: .3s;
+/* Imagem principal */
+
+.event-detail-image,
+.detail-hero {
+  width: 100%;
+  height: clamp(300px, 42vw, 520px);
+  min-height: 300px;
+  overflow: hidden;
+  position: relative;
+  background: var(--asphalt);
 }
 
-.back-link:hover {
-  color: var(--orange);
-  border-color: var(--orange);
-  transform: translateX(-5px);
+.event-detail-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
+
+/* Eventos antigos que usam detail-hero */
 
 .detail-hero {
-  background: var(--asphalt);
-  color: white;
-  padding: 80px 8%;
-  min-height: 440px;
-  position: relative;
-  overflow: hidden;
+  height: auto;
+  padding: 90px 10%;
   display: flex;
   flex-direction: column;
   justify-content: center;
+  color: white;
 }
 
 .detail-hero::after {
   content: '';
   position: absolute;
-  width: 340px;
-  height: 340px;
   right: -100px;
   bottom: -150px;
+  width: 340px;
+  height: 340px;
   border: 45px solid rgba(198,255,0,.12);
   border-radius: 50%;
 }
@@ -539,20 +577,20 @@ img {
 .detail-hero .tag {
   display: inline-block;
   width: fit-content;
+  margin-bottom: 25px;
   color: var(--lime);
   font-size: 10px;
   font-weight: 900;
   letter-spacing: 3px;
-  margin-bottom: 25px;
 }
 
 .detail-hero h1 {
   position: relative;
   z-index: 2;
   font-family: 'Barlow Condensed', sans-serif;
-  font-size: clamp(75px, 12vw, 145px);
+  font-size: clamp(65px, 10vw, 120px);
   font-weight: 900;
-  line-height: .8;
+  line-height: .82;
   letter-spacing: -3px;
 }
 
@@ -570,6 +608,8 @@ img {
   line-height: 1.8;
 }
 
+/* Imagem especial de Natal */
+
 .christmas-hero {
   background:
     linear-gradient(90deg, rgba(21,23,25,.97), rgba(21,23,25,.75)),
@@ -580,33 +620,85 @@ img {
   color: var(--orange);
 }
 
+/* Conteúdo de todas as páginas */
+
+.event-detail-content,
 .detail-content {
-  display: grid;
-  grid-template-columns: 1.5fr .8fr;
-  gap: 65px;
-  padding: 75px 0 0;
+  width: 80%;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding-top: 55px;
 }
 
-.detail-info .eyebrow {
-  color: var(--orange);
-  margin-bottom: 18px;
+.event-detail-content {
+  max-width: 900px;
 }
 
-.detail-info h2 {
-  font-family: 'Barlow Condensed', sans-serif;
-  font-size: clamp(38px, 5vw, 58px);
-  line-height: .95;
+.back-link {
+  display: inline-block;
+  margin-bottom: 35px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid var(--lime);
+  font-size: 10px;
   font-weight: 900;
+  letter-spacing: 1px;
+  transition: .3s;
+}
+
+.back-link:hover {
+  color: var(--orange);
+  border-color: var(--orange);
+  transform: translateX(-5px);
+}
+
+/* Categoria */
+
+.event-detail-content .event-category {
+  display: inline-block;
+  position: static;
+  margin-bottom: 20px;
+  background: var(--lime);
+  color: var(--asphalt);
+}
+
+/* Datas */
+
+.event-detail-content .event-date {
+  margin-bottom: 15px;
+}
+
+/* Títulos */
+
+.event-detail-content h1,
+.detail-hero h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(65px, 9vw, 110px);
+  font-weight: 900;
+  line-height: .82;
+  letter-spacing: -2px;
+}
+
+.event-detail-content h1 {
   margin-bottom: 25px;
 }
 
-.detail-info > p:not(.eyebrow) {
-  color: #62676A;
-  font-size: 14px;
-  line-height: 1.9;
-  margin-bottom: 18px;
+.event-detail-content h1 span,
+.brand-dot {
+  color: var(--orange);
 }
 
+/* Descrição */
+
+.event-description {
+  max-width: 750px;
+  color: #62676A;
+  font-size: 15px;
+  line-height: 1.9;
+}
+
+/* Informações dos eventos */
+
+.event-info,
 .info-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -617,23 +709,70 @@ img {
   border-bottom: 1px solid #D3D3CD;
 }
 
+.event-info > div,
 .info-grid > div {
   display: flex;
   flex-direction: column;
   gap: 9px;
 }
 
+.event-info span,
 .info-grid span {
   color: var(--orange);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 900;
   letter-spacing: 2px;
 }
 
+.event-info strong,
 .info-grid strong {
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.6;
 }
+
+.event-info p {
+  color: #747474;
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.event-detail-content > .header-button {
+  display: inline-block;
+}
+
+
+/* ========================================
+   CONTEÚDO ANTIGO DOS EVENTOS 1 A 6
+======================================== */
+
+.detail-content {
+  display: grid;
+  grid-template-columns: 1.5fr .8fr;
+  gap: 65px;
+}
+
+.detail-info .eyebrow {
+  margin-bottom: 18px;
+  color: var(--orange);
+}
+
+.detail-info h2 {
+  margin-bottom: 25px;
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(38px, 5vw, 58px);
+  font-weight: 900;
+  line-height: .95;
+}
+
+.detail-info > p:not(.eyebrow) {
+  margin-bottom: 18px;
+  color: #62676A;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+
+/* PAINEL LATERAL */
 
 .detail-side {
   min-height: 350px;
@@ -649,20 +788,20 @@ img {
 .detail-side::after {
   content: '';
   position: absolute;
+  top: 80px;
+  right: -90px;
   width: 240px;
   height: 240px;
   border: 35px solid rgba(21,23,25,.1);
   border-radius: 50%;
-  right: -90px;
-  top: 80px;
 }
 
 .side-number {
+  color: rgba(21,23,25,.22);
   font-family: 'Barlow Condensed', sans-serif;
   font-size: 100px;
   font-weight: 900;
   line-height: .8;
-  color: rgba(21,23,25,.22);
 }
 
 .detail-side > p {
@@ -699,6 +838,11 @@ img {
   border-color: rgba(255,255,255,.15);
 }
 
+
+/* ========================================
+   RODAPÉ
+======================================== */
+
 .footer {
   min-height: 115px;
   padding: 30px 8%;
@@ -718,26 +862,43 @@ img {
   letter-spacing: 1.5px;
 }
 
+
+/* ========================================
+   ANIMAÇÕES
+======================================== */
+
 @keyframes fadeUp {
   from {
     opacity: 0;
     transform: translateY(25px);
   }
+
   to {
     opacity: 1;
     transform: translateY(0);
   }
 }
 
-.hero-content,
 .detail-hero,
 .detail-content {
   animation: fadeUp .8s ease both;
 }
 
-.event-card {
-  animation: fadeUp .7s ease both;
+.reveal {
+  opacity: 0;
+  transform: translateY(25px);
+  transition: opacity .7s ease, transform .7s ease;
 }
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* ========================================
+   TABLETS
+======================================== */
 
 @media (max-width: 1000px) {
   .header {
@@ -760,7 +921,17 @@ img {
   .detail-content {
     gap: 35px;
   }
+
+  .event-detail-content,
+  .detail-content {
+    width: 86%;
+  }
 }
+
+
+/* ========================================
+   CELULARES
+======================================== */
 
 @media (max-width: 700px) {
   .header {
@@ -789,9 +960,11 @@ img {
   }
 
   .header-button {
-    font-size: 9px;
     padding: 11px 13px;
+    font-size: 9px;
   }
+
+  /* Hero */
 
   .hero {
     min-height: 600px;
@@ -819,6 +992,8 @@ img {
     letter-spacing: 1px;
   }
 
+  /* Ticker */
+
   .ticker {
     height: 52px;
   }
@@ -826,6 +1001,8 @@ img {
   .ticker-track span {
     font-size: 22px;
   }
+
+  /* Eventos */
 
   .events-section {
     padding: 75px 6%;
@@ -860,16 +1037,21 @@ img {
     height: 240px;
   }
 
+  /* Sobre */
+
   .about-section {
     padding: 80px 7%;
   }
 
+  /* Páginas de eventos */
+
   .event-detail {
-    padding: 40px 6% 75px;
+    padding-bottom: 70px;
   }
 
-  .back-link {
-    margin-bottom: 35px;
+  .event-detail-image {
+    height: 280px;
+    min-height: 0;
   }
 
   .detail-hero {
@@ -877,24 +1059,36 @@ img {
     padding: 55px 7%;
   }
 
+  .event-detail-content,
+  .detail-content {
+    width: 88%;
+    padding-top: 35px;
+  }
+
+  .event-detail-content h1 {
+    font-size: clamp(55px, 15vw, 85px);
+  }
+
   .detail-hero h1 {
-    font-size: clamp(65px, 16vw, 100px);
+    font-size: clamp(60px, 16vw, 95px);
   }
 
   .detail-content {
     grid-template-columns: 1fr;
     gap: 35px;
-    padding-top: 50px;
   }
 
+  .event-info,
   .info-grid {
     grid-template-columns: 1fr;
-    gap: 20px;
+    gap: 22px;
   }
 
   .detail-side {
     min-height: 310px;
   }
+
+  /* Rodapé */
 
   .footer {
     flex-direction: column;
@@ -902,6 +1096,11 @@ img {
     padding: 35px 7%;
   }
 }
+
+
+/* ========================================
+   ACESSIBILIDADE
+======================================== */
 
 @media (prefers-reduced-motion: reduce) {
   *,
